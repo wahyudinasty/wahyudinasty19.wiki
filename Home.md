@@ -1,7 +1,4 @@
-Welcome to the wahyudinasty19 
-
-`# wahyudinasty19
-
+Welcome to the wahyudinasty
 # 💫 About Me:
 **Hi there 👋, wahyudi nasty is here!
 I'm a junior developer 🌱I really like about frontend, now I'm learning JavaScript and others⚡**
@@ -23,5 +20,5 @@ null
 
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-`
+
 
